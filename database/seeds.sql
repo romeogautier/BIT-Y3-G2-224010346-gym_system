@@ -1,15 +1,18 @@
 -- ==========================================
--- SEED DATA (Based on your screenshots)
--- ==========================================
+-- SEED DATA 
+-- =========================================
 
 USE gym_booking;
 
 -- 1. Insert Users
 -- Passwords for all accounts are: admin123, member123, trainer123
 INSERT INTO `users` (`user_id`, `username`, `email`, `password_hash`, `role`, `created_at`) VALUES
-(1, 'Admin', 'admin@gym.com', '$2y$10$eImiTXuWVxfM37uY4JANjQ==q9q9q9q9q9q9q9q9q9q9q9', 'admin', '2026-12-10 09:30:09'),
-(2, 'John', 'john@email.com', '$2y$10$eImiTXuWVxfM37uY4JANjQ==q9q9q9q9q9q9q9q9q9q9q9', 'member', '2026-12-10 09:30:09'),
-(3, 'Sarah', 'sarah@gym.com', '$2y$10$eImiTXuWVxfM37uY4JANjQ==q9q9q9q9q9q9q9q9q9q9q9', 'trainer', '2026-12-10 13:39:14');
+(1, 'Admin', 'admin@gym.com', '$2y$10$eImiTXuWVxfM37uY4JANjQ==q9q9q9q9q9q9q9q9q9q9q9', 'admin', '2026-11-30 09:30:09'),
+(2, 'John', 'john@email.com', '$2y$10$eImiTXuWVxfM37uY4JANjQ==q9q9q9q9q9q9q9q9q9q9q9', 'member', '2026-11-30 09:30:09'),
+(3, 'Sarah', 'sarah@gym.com', '$2y$10$eImiTXuWVxfM37uY4JANjQ==q9q9q9q9q9q9q9q9q9q9q9', 'trainer', '2026-11-30 13:39:14');
+(4, 'Muhire', 'muhire@gym.com', '$2y$10$eImiTXuWVxfM37uY4JANjQ==q9q9q9q9q9q9q9q9q9q9q9', 'trainer', '2026-11-30 13:39:14');
+(5, 'Eric', 'eric@gym.com', '$2y$10$eImiTXuWVxfM37uY4JANjQ==q9q9q9q9q9q9q9q9q9q9q9', 'trainer', '2026-11-30 13:39:14');
+
 
 -- 2. Insert Trainers
 -- Note: These use the exact image filenames from your screenshot
@@ -21,7 +24,7 @@ INSERT INTO `trainers` (`trainer_id`, `full_name`, `specialization`, `hourly_rat
 -- 3. Insert Members
 -- (Added so that the bookings table can link to a valid member)
 INSERT INTO `members` (`member_id`, `full_name`, `phone`, `email`) VALUES
-(1, 'John Doe', '0788111222', 'john@email.com');
+(1, 'John', '0788111222', 'john@email.com');
 
 -- 4. Insert Services
 -- Note: These use the exact image filenames from your screenshot
